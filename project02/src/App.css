@@ -1,0 +1,176 @@
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.App {
+  background-image: url('C:\Users\DELL\Desktop\Calculator\project02\public\cal1.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+
+/* calculator panel centered and larger */
+.calc-container {
+  width: min(720px, 94%);
+  max-width: 780px;
+  background: rgba(0, 0, 0, 0.848); /* almost white panel for contrast */
+  backdrop-filter: blur(4px); /* subtle blur of background behind panel */
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 12px 30px rgb(255, 255, 255);
+  text-align: center;
+}
+
+/* Title */
+.title {
+  font-size: 2.25rem;
+  margin-bottom: 14px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* display area */
+.display {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.result {
+  width: 100%;
+  text-align: right;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #000000;
+  padding: 20px 14px;
+  background: rgb(255, 255, 255);
+  border-radius: 8px;
+  box-shadow: inset 0 -1px 0 rgba(0,0,0,0.03);
+}
+
+/* input */
+.input {
+  width: 100%;
+  max-width: 320px;
+  padding: 10px 12px;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  border: 1px solid rgb(255, 255, 255);
+  outline: none;
+}
+
+/* keypad grid */
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  justify-items: center;
+  margin: 20px 0;
+}
+
+/* ops and controls */
+.ops {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin-bottom: 12px;
+
+}
+.controls {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  margin-top: 6px;
+}
+
+/* keys style (numbers, ops, ctrl) */
+.key {
+  min-width: 54px;
+  min-height: 46px;
+  padding: 20px 15px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform .08s ease, box-shadow .08s ease;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+}
+
+.key:active { transform: translateY(2px); }
+
+.number {
+  background: linear-gradient(180deg,#fff,#f6f6f6);
+  border: 1px solid rgba(0,0,0,0.06);
+}
+
+.op {
+  background: linear-gradient(180deg,#6ce5b3dc,#6cefa7d9);
+  border: 1px solid rgb(0, 0, 0);
+  font-weight: 700;
+  
+}
+.op1 {
+  background: linear-gradient(180deg,#d4f11a,#d4f11a);
+  border: 1px solid rgba(0,0,0,0.08);
+  font-weight: 700;
+  
+}
+
+.ctrl {
+  background: linear-gradient(180deg,#e8eefc,#cfdffb);
+  border: 1px solid rgba(0,0,0,0.06);
+}
+
+/* make things larger on wider screens */
+@media (min-width: 900px) {
+  .calc-container { padding: 50px; border-radius: 20px; }
+  .result { font-size: 2.6rem; padding: 14px; }
+  .input { font-size: 1.25rem; padding: 12px 14px; max-width: 420px; }
+  .key { min-width: 68px; min-height: 56px; font-size: 2.1rem; border-radius: 12px; }
+  .keypad { grid-template-columns: repeat(5, 1fr); gap: 12px; }
+}
+
+
+
+
